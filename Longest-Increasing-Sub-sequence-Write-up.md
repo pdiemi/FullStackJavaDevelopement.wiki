@@ -1,5 +1,8 @@
 **Longest Increasing Subsequence.**
 
+**Developer**: Diemi Pham
+**Date**: Dec 2020
+
 DESCRIPTION
 
 **Project Objective:**
